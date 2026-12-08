@@ -38,7 +38,7 @@
   {
    "id": "loom",
    "name": "LOOM-8",
-   "version": "0.14",
+   "version": "0.25",
    "author": "charlesvestal (SMK-37 port: andrewrasta)",
    "license": "GPL-3.0",
    "about": "8-track polymetric groovebox and synthesizer workstation with scenes and expressive pad control.",
@@ -286,6 +286,17 @@
    "about": "Dual-core 5-track SLOOP groovebox expansion with Synthwave Miami splash, 30 synthesized drum kits, arranger scenes, and built-in Neon arcade mini-games.",
    "repo": "https://github.com/andrewrasta/SPAMPY-0.0-r949",
    "package": "https://andrewrasta.github.io/smk37/firmware/spampy-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "h1",
+   "name": "handy-1 (h1)",
+   "version": "0.4.0",
+   "author": "Jake Handy (SMK-37 port: andrewrasta)",
+   "license": "MIT",
+   "about": "Sixteen full-screen animated instruments with dual-core DSP, loop recorder, step sequencer, arpeggiator, and metronome.",
+   "repo": "https://github.com/andrewrasta/h1",
+   "package": "https://andrewrasta.github.io/smk37/firmware/h1-smk37.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
   }
  ]
