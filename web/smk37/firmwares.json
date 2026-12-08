@@ -1,5 +1,5 @@
 {
- "note": "SMK-37 ports from https://andrewrasta.github.io/smk37/ \u2014 each package is fetched directly when started",
+ "note": "SMK-37 ports from https://andrewrasta.github.io/smk37/ — each package is fetched directly when started",
  "default": "jiant",
  "firmwares": [
   {
@@ -297,6 +297,94 @@
    "about": "Sixteen full-screen animated instruments with dual-core DSP, loop recorder, step sequencer, arpeggiator, and metronome.",
    "repo": "https://github.com/andrewrasta/h1",
    "package": "https://andrewrasta.github.io/smk37/firmware/h1-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "erik37",
+   "name": "Erik37",
+   "version": "1.3",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Sampled concert grand piano built natively for M-Vave SMK-37 with velocity, damper resonance, and reverb.",
+   "repo": "https://github.com/genkigenki/erik37",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/erik37-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "snoop37",
+   "name": "Snoop37 (SLOOP)",
+   "version": "2.8.5",
+   "author": "genkigenki / isod89",
+   "license": "GPL-3.0",
+   "about": "Flagship dual-core SLOOP 5-track groovebox ported to M-Vave SMK-37 by @genkigenki.",
+   "repo": "https://github.com/genkigenki/sloop-fm1",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/snoop37-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "ghoulbox",
+   "name": "Ghoulbox (Felucca)",
+   "version": "2.1",
+   "author": "genkigenki / kurogedelic",
+   "license": "GPL-3.0",
+   "about": "Reference Felucca / Ghoulbox multi-engine synth & groovebox for M-Vave SMK-37.",
+   "repo": "https://github.com/genkigenki/Felucca",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/ghoulbox-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "makkuro37",
+   "name": "Makkuro37",
+   "version": "0.3",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Atmospheric microtonal drone synthesizer built natively for M-Vave SMK-37.",
+   "repo": "https://github.com/genkigenki/Makkuro37",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/makkuro37-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "vector37",
+   "name": "Vector37",
+   "version": "0.3.2",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Orbiting overtone & vector synthesizer built natively for M-Vave SMK-37.",
+   "repo": "https://github.com/genkigenki/Vector37",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/vector37-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "speak37",
+   "name": "Speak37",
+   "version": "1.0",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Retro LPC talking speech & formant synthesizer for M-Vave SMK-37.",
+   "repo": "https://github.com/genkigenki/Speak37",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/speak37-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "polly",
+   "name": "Polly",
+   "version": "0.4.1",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Yamaha QY70-style pocket arranger & auto-accompaniment groovebox for M-Vave SMK-37.",
+   "repo": "https://github.com/genkigenki/fm1-polly",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/polly-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "aisling",
+   "name": "AISLING",
+   "version": "1.8.2",
+   "author": "stephencummins",
+   "license": "GPL-3.0",
+   "about": "Dreamlike ambient & generative synthesizer ported to M-Vave SMK-37 Elite.",
+   "repo": "https://github.com/stephencummins/smk37-aisling",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/aisling-smk37-elite.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
   }
  ]
