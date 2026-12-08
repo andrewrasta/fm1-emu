@@ -232,6 +232,61 @@
    "repo": "https://github.com/andrewrasta/BOP-1",
    "package": "https://andrewrasta.github.io/smk37/firmware/bop1-smk37.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "noizdemons",
+   "name": "NOIZ DEMONS",
+   "version": "1.0",
+   "author": "SPIKE-the-Percussionist (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Industrial & noise percussion groovebox fork of Golana/Felucca tuned for aggressive rhythms, gritty FM/noise engines and live performance.",
+   "repo": "https://github.com/andrewrasta/noiz_demons",
+   "package": "https://andrewrasta.github.io/smk37/firmware/noizdemons-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "analogbeast",
+   "name": "analogBEAST",
+   "version": "2.0.0-rc2",
+   "author": "dzwerg (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Multi-engine virtual analog & hybrid groovebox with 48 kHz UAC audio, song-transpose, arpeggiator source routing and hands-on sound design.",
+   "repo": "https://github.com/andrewrasta/analogBEAST",
+   "package": "https://andrewrasta.github.io/smk37/firmware/analogbeast-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "gnomad",
+   "name": "Gnomad",
+   "version": "1.0.0-r12",
+   "author": "kpalaniuk (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Streamlined pocket groovebox fork of Felucca with Easy/Pro modes, curated 10-picture workflow, custom sound bank and tactile live jamming.",
+   "repo": "https://github.com/andrewrasta/gnomad-firmware",
+   "package": "https://andrewrasta.github.io/smk37/firmware/gnomad-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "fm1chord",
+   "name": "FM1-CHORD",
+   "version": "1.0",
+   "author": "math0ne (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "One-finger diatonic chord machine & multi-engine synthesizer — play rich voicings, inversions and progressions straight from the 27-key layout.",
+   "repo": "https://github.com/andrewrasta/fm1-chord",
+   "package": "https://andrewrasta.github.io/smk37/firmware/fm1chord-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "spampy",
+   "name": "SPAMPY",
+   "version": "1.2-r080",
+   "author": "Spampy-Droid (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Dual-core 5-track SLOOP groovebox expansion with Synthwave Miami splash, 30 synthesized drum kits, arranger scenes, and built-in Neon arcade mini-games.",
+   "repo": "https://github.com/andrewrasta/SPAMPY-0.0-r949",
+   "package": "https://andrewrasta.github.io/smk37/firmware/spampy-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
   }
  ]
 }
