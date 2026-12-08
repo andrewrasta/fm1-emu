@@ -430,6 +430,39 @@
    "repo": "https://github.com/Esper-Doll/esper",
    "package": "https://andrewrasta.github.io/smk37/firmware/community/esper-smk37.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "fmel1",
+   "name": "FMel-1 (Mellotron)",
+   "version": "1.0",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Vintage Mellotron-style tape synthesizer for M-Vave SMK-37 by @genkigenki — classic tape flutes, strings, choirs, and warm tape saturation/wow/flutter across all 37 keys.",
+   "repo": "https://github.com/genkigenki/fmel-1",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/fmel1-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "melodee",
+   "name": "Melodee",
+   "version": "1.3.6",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Dual-core melodic groovebox & polyphonic sequencer ported to M-Vave SMK-37 by @genkigenki — white-key scale modes, 909 drums, chord helpers, and custom DSP arena.",
+   "repo": "https://github.com/genkigenki/melodee",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/melodee-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "fm1dock-digital",
+   "name": "fm1-dock Digital",
+   "version": "1.1.1",
+   "author": "joakimeriksson",
+   "license": "GPL-3.0",
+   "about": "Pre-loaded Digital Synth pack for fm1-dock by @joakimeriksson — classic digital & wavetable synth modules (ESQ-1, FM6, SID, Scintilla) switchable live by holding HOME.",
+   "repo": "https://github.com/joakimeriksson/fm1-dock",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/fm1dock-digital-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
   }
  ]
 }
