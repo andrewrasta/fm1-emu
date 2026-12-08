@@ -4,7 +4,7 @@
  "firmwares": [
   {
    "id": "jiant",
-   "name": "JIANT FM",
+   "name": "JIANT FM (Full Flash)",
    "version": "v0.9.18",
    "author": "juanjiant-bit (SMK-37 port: andrewrasta)",
    "license": "GPL-3.0",
@@ -14,9 +14,20 @@
    "installer": "https://andrewrasta.github.io/smk37/"
   },
   {
+   "id": "jiant-v10",
+   "name": "JIANT FM BIO (RAM-Only)",
+   "version": "V10.8.96",
+   "author": "juanjiant-bit (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Latest JIANT BIO Synthetic System: Mitosis boot, round UI (thermal-ball knobs, tube faders, wandering creatures), RADIO ONDA, LIFE FX, WAVE, PADS, GLOBAL ENVELOPE, DJ FILTER, and TRS MIDI OUT (Pro, Elite & MKE-P37).",
+   "repo": "https://github.com/andrewrasta/JIANT",
+   "package": "https://andrewrasta.github.io/smk37/firmware/jiant-v10-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
    "id": "clipper",
    "name": "Clipper",
-   "version": "1.1",
+   "version": "1.3.1",
    "author": "isod89 (SMK-37 port: andrewrasta)",
    "license": "GPL-3.0",
    "about": "4-track clip-launching groovebox built on SLOOP with scenes, live performance remixing, and outer-key drums.",
@@ -38,7 +49,7 @@
   {
    "id": "grimm",
    "name": "GR!MM",
-   "version": "2.0",
+   "version": "3.0",
    "author": "GRiMMBIENT (SMK-37 port: andrewrasta)",
    "license": "GPL-3.0",
    "about": "Dark ambient, drone, and experimental multi-engine synth with rich FX and visual themes.",
@@ -49,7 +60,7 @@
   {
    "id": "hortator",
    "name": "Hortator",
-   "version": "0.26",
+   "version": "1.0.1",
    "author": "DeadActive (SMK-37 port: andrewrasta)",
    "license": "GPL-3.0",
    "about": "8-track drum machine and step sequencer with per-track fader mixing and 16-pad triggers.",
@@ -60,7 +71,7 @@
   {
    "id": "sloopdx",
    "name": "sloopDX",
-   "version": "4.0",
+   "version": "4.0.2",
    "author": "zvenson (SMK-37 port: andrewrasta)",
    "license": "GPL-3.0",
    "about": "SLOOP fork supercharged with expanded DX7 FM6 banks, live mixer, and performance FX.",
@@ -82,7 +93,7 @@
   {
    "id": "fm106",
    "name": "FM-106",
-   "version": "beta",
+   "version": "1.02",
    "author": "patttf (SMK-37 port: andrewrasta)",
    "license": "GPL-3.0",
    "about": "Juno-106 inspired analog-style polysynth with lush chorus, sub-oscillator, and fader control.",
@@ -93,7 +104,7 @@
   {
    "id": "golana",
    "name": "Golana",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Gadlele (SMK-37 port: andrewrasta)",
    "license": "GPL-3.0",
    "about": "Polysynth and arpeggiator built on Felucca with 24 factory programs and hands-on filter controls.",
@@ -159,7 +170,7 @@
   {
    "id": "lcd4",
    "name": "LCD-4",
-   "version": "0.1.2",
+   "version": "1.0.0",
    "author": "devrvega (SMK-37 port: andrewrasta)",
    "license": "GPL-3.0",
    "about": "4-track cassette-style looper and experimental tape machine.",
@@ -198,6 +209,17 @@
    "about": "Commodore 64 MOS 6581/8580 SID chip synthesizer with ring mod, hard sync, and wavetable arps.",
    "repo": "https://github.com/andrewrasta/sid-1",
    "package": "https://andrewrasta.github.io/smk37/firmware/sid-1-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "min1",
+   "name": "MIN-1",
+   "version": "0.2.2",
+   "author": "Reytian (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Philip Glass-inspired minimalist generative ensemble: repeating figures, slow chord cycles, EASY chord keys, and 8 persistent song slots.",
+   "repo": "https://github.com/andrewrasta/fm1-min1",
+   "package": "https://andrewrasta.github.io/smk37/firmware/min1-smk37.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
   }
  ]
