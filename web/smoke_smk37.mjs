@@ -6,7 +6,7 @@ import { readFileSync } from "node:fs";
 const dir = new URL(`${process.argv[2] || "web/dist"}/smk37/`, `file://${process.cwd()}/`);
 const { fetchPackage } = await import(new URL("fwsc.js", dir));
 const cat = JSON.parse(readFileSync(new URL("firmwares.json", dir)));
-const { bytes, url } = await fetchPackage(cat.firmwares.find((f) => f.id === "ghoulbox"));
+const { bytes, url } = await fetchPackage(cat.firmwares.find((f) => f.id === (cat.default || "jiant")) || cat.firmwares[0]);
 const { jitImports } = await import(new URL("jit.js", dir));
 let x;
 const { instance } = await WebAssembly.instantiate(readFileSync(new URL("fm1_web.wasm", dir)), { env: jitImports(() => x) });
