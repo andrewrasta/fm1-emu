@@ -386,6 +386,50 @@
    "repo": "https://github.com/stephencummins/smk37-aisling",
    "package": "https://andrewrasta.github.io/smk37/firmware/community/aisling-smk37-elite.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "jamesos",
+   "name": "JamesOS-K",
+   "version": "1.0.1",
+   "author": "aarongrando",
+   "license": "GPL-3.0",
+   "about": "Polyphonic 3-track Plaits groovebox (24 engines: VA, wavetable, 2-op/6-op DX7 FM, granular, physical modelling, speech, chiptune) + 4-lane drum kit, step sequencer, arranger & 128 presets by @aarongrando.",
+   "repo": "https://github.com/aarongrando/JamesOS",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/jamesos-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "klingklang",
+   "name": "KLINGKLANG (fm1-dock)",
+   "version": "1.1.1",
+   "author": "joakimeriksson",
+   "license": "GPL-3.0",
+   "about": "Kraftwerk / The Man-Machine 4-module synth suite on fm1-dock by @joakimeriksson — Minimoog + Synthanorma sequencer, Sennheiser 20-band Vocoder, Polymoog 203a, and Robodrums.",
+   "repo": "https://github.com/joakimeriksson/fm1-klingklang",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/klingklang-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "fm1dock",
+   "name": "fm1-dock",
+   "version": "1.1.1",
+   "author": "joakimeriksson",
+   "license": "GPL-3.0",
+   "about": "Modular multi-synth launcher firmware for SMK-37 by @joakimeriksson — carry multiple standalone synth modules in flash and switch between them live by holding HOME.",
+   "repo": "https://github.com/joakimeriksson/fm1-dock",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/fm1dock-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "esper",
+   "name": "ESPER",
+   "version": "1.0",
+   "author": "Esper-Doll",
+   "license": "GPL-3.0",
+   "about": "Felucca/Ghoulbox groovebox fork by @Esper-Doll with native M-Vave SMK-37 support, custom artwork, expanded sound banks, and mobile companion app.",
+   "repo": "https://github.com/Esper-Doll/esper",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/esper-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
   }
  ]
 }
