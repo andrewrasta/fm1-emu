@@ -429,4 +429,5 @@ firmwares, and M-VAVE's own.
 | [OPN-1 2.0.0](https://joakimeriksson.github.io/fm1-emu/smk37/?fw=opn1) | [putchdev (SMK-37 port: andrewrasta)](https://github.com/andrewrasta/opn-1) | Sega Genesis / Mega Drive YM2612 (OPN2) 4-operator FM chiptune synthesizer. |
 | [SID-1 1.0.0](https://joakimeriksson.github.io/fm1-emu/smk37/?fw=sid1) | [putchdev (SMK-37 port: andrewrasta)](https://github.com/andrewrasta/sid-1) | Commodore 64 MOS 6581/8580 SID chip synthesizer with ring mod, hard sync, and wavetable arps. |
 | [MIN-1 0.2.2](https://joakimeriksson.github.io/fm1-emu/smk37/?fw=min1) | [Reytian (SMK-37 port: andrewrasta)](https://github.com/andrewrasta/fm1-min1) | Philip Glass-inspired minimalist generative ensemble: repeating figures, slow chord cycles, EASY chord keys, and 8 persistent song slots. |
+| [BOP-1 1.0.0](https://joakimeriksson.github.io/fm1-emu/smk37/?fw=bop1) | [devrvega (SMK-37 port: andrewrasta)](https://github.com/andrewrasta/BOP-1) | Playful visual synthesizer & music toy that scales from kid-friendly instant jamming and animated friends up to a full subtractive synth with 8 song slots. |
 <!-- /smk37-firmwares -->

@@ -221,6 +221,17 @@
    "repo": "https://github.com/andrewrasta/fm1-min1",
    "package": "https://andrewrasta.github.io/smk37/firmware/min1-smk37.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "bop1",
+   "name": "BOP-1",
+   "version": "1.0.0",
+   "author": "devrvega (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Playful visual synthesizer & music toy that scales from kid-friendly instant jamming and animated friends up to a full subtractive synth with 8 song slots.",
+   "repo": "https://github.com/andrewrasta/BOP-1",
+   "package": "https://andrewrasta.github.io/smk37/firmware/bop1-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
   }
  ]
 }
