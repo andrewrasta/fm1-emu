@@ -463,6 +463,182 @@
    "repo": "https://github.com/joakimeriksson/fm1-dock",
    "package": "https://andrewrasta.github.io/smk37/firmware/community/fm1dock-digital-smk37.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "mc-1",
+   "name": "MC-1",
+   "version": "1.2.0",
+   "author": "andrewrasta",
+   "license": "GPL-3.0",
+   "about": "Roland MC-303 / SH-101 inspired groovebox by @dspaudio with dual-core LA-PCM engine, 112 freshly rebuilt sounds, 8 melodic + 3 worker voices, step sequencer, and full SMK-37 wheels/pads.",
+   "repo": "https://github.com/andrewrasta/mc-1",
+   "package": "https://andrewrasta.github.io/smk37/firmware/mc-1-1.2.0-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "fm1-quest",
+   "name": "FM1 Quest",
+   "version": "0.21",
+   "author": "andrewrasta",
+   "license": "GPL-3.0",
+   "about": "Playable dark-fantasy sidescrolling RPG adventure by @hericdk synced directly to a full SLOOP groovebox with 33 synthesized drum kits, 9 sample sets, and animated pixel-art quests.",
+   "repo": "https://github.com/andrewrasta/fm1-quest",
+   "package": "https://andrewrasta.github.io/smk37/firmware/fm1-quest-0.21-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "purplemonkey",
+   "name": "PurpleMonkey",
+   "version": "0.11",
+   "author": "andrewrasta",
+   "license": "GPL-3.0",
+   "about": "Acid bassline & funk-mutation groovebox by @Quixotic7 (ChoralRoot's author) featuring 4 animated modular character rigs, 64 CZ-1 tones, 16 FM6 patches, and live beat mutations.",
+   "repo": "https://github.com/andrewrasta/PurpleMonkeyFM1",
+   "package": "https://andrewrasta.github.io/smk37/firmware/purplemonkey-0.11-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "coralflower",
+   "name": "CoralFlower",
+   "version": "0.6.1",
+   "author": "andrewrasta",
+   "license": "GPL-3.0",
+   "about": "Generative polyrhythmic ambient & organic floral visual synthesizer by @FicusFicusov — blooms reactive living botanical art on the 240x240 LCD while weaving lush harmonic chord layers.",
+   "repo": "https://github.com/andrewrasta/CoralFlower",
+   "package": "https://andrewrasta.github.io/smk37/firmware/coralflower-0.6.1-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "skiff",
+   "name": "Skiff",
+   "version": "2.7.2",
+   "author": "illuminus5",
+   "license": "GPL-3.0",
+   "about": "Flagship native SMK-37 Eurorack modular synthesizer & patchable rack by @illuminus5 (238★) — patch oscillators, filters, LFOs, sequencers, and effects right on the 240x240 screen.",
+   "repo": "https://github.com/illuminus5/skiff",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/skiff-2.7.2-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "obervave",
+   "name": "OberVave",
+   "version": "3.8",
+   "author": "zvenson",
+   "license": "GPL-3.0",
+   "about": "Classic Oberheim OB-Xa analog polysynth emulation by @zvenson (80★) with native SMK-37 support — huge brass pads, split/double voice layers, stereo pan spread, and rich chorus.",
+   "repo": "https://github.com/zvenson/obervave",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/obervave-3.8-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "fmini-1",
+   "name": "FMini-1",
+   "version": "2.6.0",
+   "author": "ruppert",
+   "license": "GPL-3.0",
+   "about": "Minimoog Model D 3-oscillator synthesizer by @ruppert (63★) with official SMK-37 builds — 24 dB transistor ladder filter, 100 factory presets, 4-voice poly/unison/mono, and 50+ MIDI CCs.",
+   "repo": "https://github.com/ruppert/fmini-1",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/fmini-1-2.6.0-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "shineon",
+   "name": "ShineOn",
+   "version": "3.5.2",
+   "author": "zvenson",
+   "license": "GPL-3.0",
+   "about": "Pink Floyd & classic prog-rock synth workstation by @zvenson with native SMK-37 support — string ensemble, Minimoog leads, electric piano, lush phaser, and tape echo.",
+   "repo": "https://github.com/zvenson/shineon",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/shineon-3.5.2-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "orbit",
+   "name": "ORBIT",
+   "version": "0.7.0",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Orbital polyrhythmic Euclidean groovebox (originally by @dspaudio, SMK-37 port by @genkigenki) — rotating planetary rings trigger evolving beats and melodic synth orbits.",
+   "repo": "https://github.com/genkigenki/smk37",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/orbit-0.7.0.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "choralroot",
+   "name": "ChoralRoot",
+   "version": "0.24",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Expressive harmonic chord & choral accompaniment synth (originally by @Quixotic7, SMK-37 port by @genkigenki) — one-finger rich voicings, basslines, and shimmering pads.",
+   "repo": "https://github.com/genkigenki/smk37",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/choralroot-0.24-beta3.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "frodhes",
+   "name": "Frodhes",
+   "version": "0.9.2",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Warm vintage Fender Rhodes electric piano (SMK-37 port by @genkigenki) — bell-like tine bark, stereo tremolo, tube amp warmth, and expressive velocity response on 37 keys.",
+   "repo": "https://github.com/genkigenki/smk37",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/frodhes-0.9.2.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "amb-1",
+   "name": "AMB-1",
+   "version": "1.1",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Lush ambient pad, drone & atmospheric texture synthesizer (SMK-37 port by @genkigenki) — deep evolving washes, shimmer reverb, and endless meditative soundscapes.",
+   "repo": "https://github.com/genkigenki/smk37",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/amb-1.1.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "dub-1",
+   "name": "DUB-1",
+   "version": "1.0.0",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Hypnotic dub techno chord & tape-delay groovebox (SMK-37 port by @genkigenki) — deep sub bass, filtered minor stabs, dub sirens, and gritty feedback delay.",
+   "repo": "https://github.com/genkigenki/smk37",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/dub-1.0.0.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "zen-1",
+   "name": "ZEN-1",
+   "version": "1.0.2",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Japanese generative ambient & FM pluck synthesizer (SMK-37 port by @genkigenki) — tranquil pentatonic chimes, koto/bell plucks, and slow generative wind textures.",
+   "repo": "https://github.com/genkigenki/smk37",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/zen-1.0.2.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "x0x37",
+   "name": "X0X",
+   "version": "0.2",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Classic ReBirth-style TR-808, TR-909 & dual TB-303 acid techno groovebox (SMK-37 port by @genkigenki) — squelchy resonant acid basslines and punchy analog drum patterns.",
+   "repo": "https://github.com/genkigenki/smk37",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/x0x37-0.2.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "fomni37",
+   "name": "FoMni-1",
+   "version": "0.2",
+   "author": "genkigenki",
+   "license": "GPL-3.0",
+   "about": "Suzuki Omnichord-inspired strumplate & instant chord-harp synthesizer (SMK-37 port by @genkigenki) — hold a chord and strum sparkling analog harp arpeggios with built-in rhythm accompaniment.",
+   "repo": "https://github.com/genkigenki/smk37",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/fomni37-0.2.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
   }
  ]
 }
