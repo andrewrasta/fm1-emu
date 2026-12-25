@@ -509,6 +509,83 @@
    "installer": "https://andrewrasta.github.io/smk37/"
   },
   {
+   "id": "fumi1",
+   "name": "FuMi-1",
+   "version": "1.1.0",
+   "author": "cartesive (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Japanese Shigin conductor & traditional instrument synth inspired by the Suiko ST-50 — 21 Kanji-titled voices (Koto, Shakuhachi, Shamisen) on a 6-op FM engine with Suiko just intonation, koto ornaments, paired trills, looper & plate reverb.",
+   "repo": "https://github.com/andrewrasta/fumi-1",
+   "package": "https://andrewrasta.github.io/smk37/firmware/fumi-1-1.1.0-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "ctl1",
+   "name": "CTL-1",
+   "version": "1.1.1",
+   "author": "charlesvestal (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Programmable USB-MIDI performance controller & chord/arp toolkit — custom CC pages, scale lock, chord triggers, and crisp DAW/hardware MIDI control.",
+   "repo": "https://github.com/andrewrasta/fm1-ctl",
+   "package": "https://andrewrasta.github.io/smk37/firmware/ctl-1.1.1-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "fm1-move",
+   "name": "FM1-MOVE",
+   "version": "0.3.1",
+   "author": "Nicodesy06 (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Ableton Move-inspired 8-track clip-launching groovebox — color-coded 16 RGB pad clip matrix, multi-engine synths & drums, scene launch, and step capture.",
+   "repo": "https://github.com/andrewrasta/FM1-MOVE",
+   "package": "https://andrewrasta.github.io/smk37/firmware/fm1-move-0.3.1-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "zp12",
+   "name": "ZP-12",
+   "version": "3.0",
+   "author": "zvenson (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "12-bit SP-1200 & DMX vintage drum machine / sampler — 27 baked 26 kHz punchy drum waves, per-pad pitch/decay/swing, song mode, and live 16 RGB pad triggering.",
+   "repo": "https://github.com/andrewrasta/zp12",
+   "package": "https://andrewrasta.github.io/smk37/firmware/zp12-3.0-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "unholy-union",
+   "name": "Unholy Union",
+   "version": "0.1.0",
+   "author": "actuallysparky (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Generative dark ambient & drone synthesizer — evolving harmonic beds, chaotic modulation webs, stereo diffusion, and haunting atmospheric soundscapes.",
+   "repo": "https://github.com/andrewrasta/FM-1-Unholy-Union",
+   "package": "https://andrewrasta.github.io/smk37/firmware/unholyunion-0.1.0-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "estampie",
+   "name": "ESTAMPIE",
+   "version": "0.4.0",
+   "author": "ocean (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Mediaeval illuminated-manuscript groovebox — dual-core DSP, hurdy-gurdy crank on the SELECT encoder, historical voices & modal scales, and custom woodcut LCD art.",
+   "repo": "https://github.com/andrewrasta/estampie",
+   "package": "https://andrewrasta.github.io/smk37/firmware/estampie-0.4.0-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "argo",
+   "name": "ARGO",
+   "version": "1.9.1",
+   "author": "echoe (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Next-gen Felucca 1.9 fork — 128-step sequences, dual-core DSP, DRUM-X & SWARM synth engines, per-track 16-step SLICER insert, expanded reverb, and Inter Tight UI.",
+   "repo": "https://github.com/andrewrasta/argo_fm1",
+   "package": "https://andrewrasta.github.io/smk37/firmware/argo-1.9.1-smk37.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
    "id": "skiff",
    "name": "Skiff",
    "version": "2.7.2",
@@ -577,12 +654,12 @@
   {
    "id": "frodhes",
    "name": "Frodhes",
-   "version": "0.9.2",
-   "author": "genkigenki",
+   "version": "1.0.1",
+   "author": "leonardoMirabal",
    "license": "GPL-3.0",
-   "about": "Warm vintage Fender Rhodes electric piano (SMK-37 port by @genkigenki) — bell-like tine bark, stereo tremolo, tube amp warmth, and expressive velocity response on 37 keys.",
-   "repo": "https://github.com/genkigenki/smk37",
-   "package": "https://andrewrasta.github.io/smk37/firmware/community/frodhes-0.9.2.fwsc",
+   "about": "Official v1.0.1 Fender Rhodes electric piano + Vibes + Marimba with native SMK-37 support — bell-like tine bark, stereo tremolo, tube amp warmth, and expressive 37-key velocity.",
+   "repo": "https://github.com/leonardoMirabal/frodhes",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/frodhes-1.0.1-smk37-pro.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
   },
   {
