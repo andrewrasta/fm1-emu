@@ -105,6 +105,15 @@
         </details>
       </section>
 
+      <section class="box" aria-labelledby="h-remote" id="remote-box">
+        <h2 class="eyebrow" id="h-remote">📡 Remote Play (No-Flash)</h2>
+        <p style="font-size:12px;margin:0 0 8px;opacity:.85">Drive your real SMK-37 screen, keys, buttons &amp; knobs over USB/BLE while running <b>any</b> Hub firmware here — zero flashing. Requires <a href="https://andrewrasta.github.io/smk37/#remotefm1" target="_blank" rel="noopener">RemoteFM1 0.4.1</a> on your unit.</p>
+        <div class="row" style="gap:8px;align-items:center">
+          <button type="button" id="remote-connect" class="primary">Connect SMK-37 Hardware</button>
+        </div>
+        <p id="remote-status" role="status" aria-live="polite" style="font-size:12px;margin:8px 0 0;opacity:.8">Not connected</p>
+      </section>
+
       <section class="box" aria-labelledby="h-play-from">
         <h2 class="eyebrow" id="h-play-from">MIDI keyboard</h2>
         <label id="midiin" title="A MIDI keyboard plays the SMK-37's keys (notes C3..C6, with velocity) and its wheels (pitch bend, mod wheel)">MIDI input <span class="sel"><span id="midiact" aria-hidden="true"></span><select id="midi" aria-label="MIDI input"><option value="">off</option><option value="*">all inputs</option></select></span></label>

@@ -6,6 +6,7 @@
 import { fetchPackage, hubNewcomers, hubCardUrl } from "./fwsc.js";
 import { SaveStore, packageHash, changedSectors, packSectors, exportSave, importSave } from "./persistence.js";
 import { tryOutOf, loadTryOut } from "./tryout.js";
+import { RemoteBridge, SMK_BTN_OF_FM1, SMK_ENC_OF_FM1 } from "./remote-bridge.js";
 
 const CLOCKS = [60, 80, 100, 120, 160, 200, 240];
 // The device this page is for: the FM-1 (index.html) or the SMK-37 (smk37/index.html, <html
@@ -562,6 +563,7 @@ function showLcd() {
   if (recolour) for (let i = 0; i < out.length; i++) out[i] = recolour[lcdRaw[i]];
   new Uint16Array(ui.memory.buffer, ui.panel_lcd(), 240 * 240).set(out);
   view3d?.lcd(out);
+  remoteBridge?.pushLcd(out);
   if (big.hidden) return;
   if (!rgba) {
     rgba = new Uint32Array(65536);         // (ImageData's bytes: R, G, B, A, little-endian)
@@ -592,6 +594,7 @@ function draw() {
     }
     new Float32Array(mem(), ui.panel_leds(), 41).set(frame.leds);
     leds = frame.leds;
+    remoteBridge?.pushLeds(frame.leds);
     if (frame.pads) for (let p = 0; p < 16; p++) ui.panel_set(5, p, frame.pads[p]);
   }
   for (let i = 0; i < 64; i++) ui.panel_set(0, i, down[i]);
@@ -1543,6 +1546,84 @@ addEventListener("pagehide", () => {
 
 // Saved hashes remain accessible after catalog updates and subsequent local-file imports.
 const savedVersions = document.getElementById("saved-versions");
+// ---------------------------------------------------------------- Remote Play (No-Flash) via RemoteFM1 v2
+const remoteBtn = document.getElementById("remote-connect");
+const remoteStatus = document.getElementById("remote-status");
+let remoteMasterPrev = -1;
+const remoteBridge = remoteBtn ? new RemoteBridge({
+  onStatus({ state, detail }) {
+    if (remoteStatus) remoteStatus.textContent = detail || state;
+    if (remoteBtn) {
+      remoteBtn.textContent = state === "active" ? "Disconnect Hardware"
+        : state === "searching" ? "Scanning…"
+        : state === "taken" ? "Reconnect Hardware"
+        : "Connect SMK-37 Hardware";
+      remoteBtn.disabled = state === "searching";
+    }
+  },
+  onKey(k, on, vel) {
+    if (!node) return;
+    if (board === 1) {
+      if (on && vel > 0) setVelocity((vel - 1) / 126);
+      setKey(5 + k, on); // SMK-37 key 5 = F3 (matches RemoteFM1 key 0 = F3)
+    } else {
+      setKey(14 + k, on);
+    }
+  },
+  onButton(b, on) {
+    if (!node) return;
+    if (board === 1) {
+      const sb = SMK_BTN_OF_FM1[b];
+      if (sb !== undefined) setKey(BTN0 + sb, on);
+    } else {
+      setKey(b, on);
+    }
+  },
+  onEnc(e, delta) {
+    if (!node) return;
+    if (board === 1) {
+      const se = SMK_ENC_OF_FM1[e];
+      if (se !== undefined) send({ type: "enc", enc: se, clicks: delta });
+    } else {
+      send({ type: "enc", enc: e, clicks: delta });
+    }
+  },
+  onMaster(adc) {
+    if (!node) return;
+    if (board === 1) {
+      if (remoteMasterPrev >= 0) {
+        const diff = Math.round((adc - remoteMasterPrev) / 24);
+        if (diff !== 0) {
+          send({ type: "enc", enc: 0, clicks: diff });
+          remoteMasterPrev += diff * 24;
+        }
+      } else {
+        remoteMasterPrev = adc;
+      }
+    } else {
+      setPot(adc);
+    }
+  },
+  onMidiIn(bytes) {
+    if (!node || !bytes.length) return;
+    if (board === 0) send({ type: "midi", bytes: Array.from(bytes) });
+  },
+}) : null;
+if (remoteBtn && remoteBridge) {
+  remoteBtn.addEventListener("click", async () => {
+    if (remoteBridge.state === "active") {
+      remoteBridge.disconnect();
+      return;
+    }
+    if (!node) await tryStart(false);
+    const ok = await remoteBridge.connect();
+    if (ok && haveLcd) remoteBridge.pushLcd(recolour ? lcdOut : lcdRaw);
+  });
+  if (params.get("remote") === "1") {
+    document.getElementById("remote-box")?.scrollIntoView({ behavior: "smooth", block: "center" });
+    if (remoteStatus) remoteStatus.textContent = "Click 'Connect SMK-37 Hardware' to take over your RemoteFM1 screen & panel.";
+  }
+}
 document.getElementById("browse-saves").addEventListener("click", action(async () => {
   const records = new Map((await saveStore.list()).map(r => [r.hash, r]));
   for (const [hash, record] of memoryRecords) records.set(hash, record);

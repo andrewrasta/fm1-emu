@@ -3,6 +3,61 @@
  "default": "jiant",
  "firmwares": [
   {
+   "id": "remotefm1",
+   "name": "RemoteFM1",
+   "version": "0.4.1",
+   "author": "Quixotic7 (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Flash ONCE → play ALL 94 Hub firmwares on your real SMK-37 screen, keys, buttons & knobs with ZERO flashing via Remote Play (USB or 2M BLE MIDI)! Standalone mode also includes a full 6-op DX7 synth + 4-track MIDI looper.",
+   "repo": "https://github.com/Quixotic7/RemoteFM1",
+   "package": "https://andrewrasta.github.io/smk37/firmware/remotefm1-smk37-0.4.1.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "loom-card",
+   "name": "LOOM-8 SD (m-card)",
+   "version": "0.44",
+   "author": "charlesvestal (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "MicroSD-powered edition of LOOM-8 v0.44 built for SMK-37 units with the m-card SD mod! Streams & records WAV samples and unlimited projects directly from microSD (SPI1 PB5/PB6/PB7 + inverted PC8 CS) alongside Jacquard, Bass303, 909, Drumline & BLE MIDI+audio.",
+   "repo": "https://github.com/andrewrasta/fm1-loom",
+   "package": "https://andrewrasta.github.io/smk37/firmware/loom-card-smk37-0.44.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "elements",
+   "name": "Elements (DUO)",
+   "version": "1.0.3",
+   "author": "benwager (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Expressive 8-layer synth, sequencer & punch-in FX instrument featuring wireless Bluetooth DUO mode (sync & jam wirelessly with another Elements unit!), 16 RGB pad live performance controls, 37 velocity keys, 4 faders & hardware 3.5mm TRS MIDI OUT.",
+   "repo": "https://github.com/andrewrasta/fm1-elements",
+   "package": "https://andrewrasta.github.io/smk37/firmware/elements-smk37-1.0.3.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "bigorna",
+   "name": "BIGORNA",
+   "version": "BUILD 125",
+   "author": "nzimas (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "Elektron Digitone II-inspired 6-track dual-core FM groovebox (4-OP, DRUM, WAVY & HIVE machines), 16 sessions × 16 patterns, 14-sector loop recorder, p-locks, trig conditions, arpeggiator, USB 6-track audio out, screen reader & hardware 3.5mm TRS MIDI OUT.",
+   "repo": "https://github.com/andrewrasta/bigorna",
+   "package": "https://andrewrasta.github.io/smk37/firmware/bigorna-smk37-125.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "contagion",
+   "name": "Contagion",
+   "version": "1.2",
+   "author": "Kayman18 (SMK-37 port: andrewrasta)",
+   "license": "GPL-3.0",
+   "about": "8-voice dual-core Access Virus A/B/C-inspired wavetable synthesizer packing 1,525 factory presets across 14 banks, dual filters, 3 LFOs, mod matrix, saturation/distortion/EQ, generative sequencer, 37-key hardware velocity & 3.5mm TRS MIDI OUT.",
+   "repo": "https://github.com/andrewrasta/Contagion",
+   "package": "https://andrewrasta.github.io/smk37/firmware/contagion-smk37-1.2.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
    "id": "winampfm",
    "name": "winampFM",
    "version": "0.12",
@@ -19,7 +74,7 @@
    "version": "1.4",
    "author": "toonvank (SMK-37 port: andrewrasta)",
    "license": "GPL-3.0",
-   "about": "Self-playing generative piano & pipe organ feeding two independent aging magnetic tape loops (Tape A / B) with real-time oxide wear, reverse, freeze, room reverb, and full 37-key velocity sensitivity.",
+   "about": "Self-playing generative piano & pipe organ feeding two independent aging magnetic tape loops (Tape A / B) with real-time oxide wear, reverse, freeze, room reverb, and full 37-key velocity sensitivity Now with hardware 3.5mm TRS MIDI OUT (PC7 @ 31,250 baud).",
    "repo": "https://github.com/andrewrasta/fm1-oxide",
    "package": "https://andrewrasta.github.io/smk37/firmware/oxide-1.4-smk37.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
@@ -71,12 +126,12 @@
   {
    "id": "loom",
    "name": "LOOM-8",
-   "version": "0.25",
+   "version": "0.44",
    "author": "charlesvestal (SMK-37 port: andrewrasta)",
    "license": "GPL-3.0",
-   "about": "8-track polymetric groovebox and synthesizer workstation with scenes and expressive pad control.",
+   "about": "Major v0.44 upgrade! 8-track polyphonic workstation & groovebox (Jacquard wavetable, Digisophie, Bass303, 909, Drumline & user sampler), Bluetooth MIDI + audio, USB MIDI host, 16 RGB pad track coloring, screen reader & hardware 3.5mm TRS MIDI OUT.",
    "repo": "https://github.com/andrewrasta/fm1-loom",
-   "package": "https://andrewrasta.github.io/smk37/firmware/loom-smk37.fwsc",
+   "package": "https://andrewrasta.github.io/smk37/firmware/loom-smk37-0.44.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
   },
   {
@@ -305,7 +360,7 @@
    "version": "1.0",
    "author": "math0ne (SMK-37 port: andrewrasta)",
    "license": "GPL-3.0",
-   "about": "One-finger diatonic chord machine & multi-engine synthesizer by @math0ne — play rich voicings, inversions and progressions straight from the 27-key layout.",
+   "about": "One-finger diatonic chord machine & multi-engine synthesizer by @math0ne — play rich voicings, inversions and progressions straight from the 27-key layout Now with hardware 3.5mm TRS MIDI OUT (PC7 @ 31,250 baud) for standalone MPC & hardware synths.",
    "repo": "https://github.com/andrewrasta/fm1-chord",
    "package": "https://andrewrasta.github.io/smk37/firmware/fm1chord-smk37.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
@@ -371,7 +426,7 @@
    "version": "8.1",
    "author": "andrewrasta",
    "license": "GPL-3.0",
-   "about": "CoralFlower v8.1 generative polyrhythmic ambient & organic floral synthesizer by @FicusFicusov — new Biotron mode, cooperative glitch-free background flash saving, drum machine & living botanical LCD art.",
+   "about": "CoralFlower v8.1 generative polyrhythmic ambient & organic floral synthesizer by @FicusFicusov — new Biotron mode, cooperative glitch-free background flash saving, drum machine & living botanical LCD art Now with hardware 3.5mm TRS MIDI OUT (PC7 @ 31,250 baud) for standalone MPC & hardware synths.",
    "repo": "https://github.com/andrewrasta/CoralFlower",
    "package": "https://andrewrasta.github.io/smk37/firmware/coralflower-8.1-smk37.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"

@@ -3297,7 +3297,7 @@ impl Cpu {
                 };
             }
             27 if insn.entry.len == 4 => self.exec_raw(bus, RAW_POP_RETS_MASK, insn.raw as u32),
-            16 | 18 | 19 | 21 | 22 | 27 | 32 | 39 | 40 | 41 => self.exec_raw(bus, pre.route as u8, insn.raw as u32),
+            16 | 18 | 19 | 21 | 22 | 27 | 32 | 39 | 40 | 41 | 42 => self.exec_raw(bus, pre.route as u8, insn.raw as u32),
             17 =>
             {
                 // 4-byte offset loads/stores `R = [rB+#i]` / `[rB+#i] = R` with
@@ -3852,6 +3852,36 @@ impl Cpu {
                 let (d, k) = (((raw >> 28) & 0xf) as usize, 8 * ((raw >> 26) & 3) as u32);
                 self.regs[d] = self.regs[d] & !(0xff << k) | (((raw >> 16) & 0xff) as u32) << k;
             }
+            42 => {
+                // `ff e1 <mode> <rd_lo<<4 | rs_lo>` (and `ff f1` as a pair head):
+                // AC791N hardware COPEX instruction `r(D+1)_rD = copex(r(S+1)_rS) (mode)`
+                // (fm1-base bsp/chip/fm1_copex.h): modes 16 sincos (half-turns: lo=cos, hi=sin),
+                // 22 exp, 23 ln, 24 sqrt (raw CORDIC gain 1 / 1.20749711).
+                let mode = (raw >> 16) & 0xff;
+                let rd = ((raw >> 28) & 0xe) as usize;
+                let rs = ((raw >> 24) & 0xe) as usize;
+                let x = f32::from_bits(self.regs[rs]);
+                match mode {
+                    16 => {
+                        let (s, c) = ((x as f64) * std::f64::consts::PI).sin_cos();
+                        self.regs[rd] = (c as f32).to_bits();
+                        self.regs[rd + 1] = (s as f32).to_bits();
+                    }
+                    22 => {
+                        self.regs[rd] = x.exp().to_bits();
+                        self.regs[rd + 1] = 0;
+                    }
+                    23 => {
+                        self.regs[rd] = x.ln().to_bits();
+                        self.regs[rd + 1] = 0;
+                    }
+                    24 => {
+                        self.regs[rd] = (x.sqrt() / 1.20749711_f32).to_bits();
+                        self.regs[rd + 1] = 0;
+                    }
+                    _ => {}
+                }
+            }
             RAW_POP_RETS_MASK => {
                 // `d1 e8 <mask>`: {rets, registers of mask} = [sp++], the registers from
                 // the lowest up, then rets (the inverse of `d9 e8`)
@@ -4001,6 +4031,11 @@ fn decode_any(win: u64, pc: u32) -> Result<fm1_isa::Instruction, fm1_isa::Decode
         // work/probe/fpu78b.S); the corpora's FPU classes had none (the SMK-37's stock DSP code)
         Err(_) if matches!(win & 0xffff, 0xe53f | 0xf53f) && matches!((win >> 16) & 0xf, 7 | 8) => {
             raw(if win & 0xffff == 0xf53f { &FPU_MAC_PAIR_CRAW } else { &FPU_MAC_CRAW })
+        }
+        // `ff e1 <mode> <rd_lo<<4 | rs_lo>` (and `ff f1` as a dual-issue pair's head):
+        // AC791N hardware COPEX math instruction (modes 16 sincos, 22 exp, 23 ln, 24 sqrt)
+        Err(_) if matches!(win & 0xffff, 0xe1ff | 0xf1ff) && matches!((win >> 16) & 0xff, 16 | 22 | 23 | 24) => {
+            raw(if win & 0xffff == 0xf1ff { &COPEX_PAIR_CRAW } else { &COPEX_CRAW })
         }
         // 4-byte ALU forms decode_alu4 knows the layout of (`6c e8` `[R+#i] <<= #n`, `64 e8`
         // `[R+#i] &= R`, `6e e8` `[R+#i] >>= R`, ...): the table's classes fit only the offsets
@@ -4370,6 +4405,14 @@ static FPU_MAC_CRAW: fm1_isa::IsaEntry = fm1_isa::IsaEntry {
 static FPU_MAC_PAIR_CRAW: fm1_isa::IsaEntry = fm1_isa::IsaEntry {
     name: "fpu_mac_craw", syntax: "R += R * R (f) #", len: 4, count: 0, mask: 0, match_: 0,
     group: "alu", alt: &[], samples: &[], slots: &[],
+};
+static COPEX_CRAW: fm1_isa::IsaEntry = fm1_isa::IsaEntry {
+    name: "copex_craw", syntax: "R_R = copex(R_R) (#i)", len: 4, count: 0, mask: 0, match_: 0,
+    group: "fpu", alt: &[], samples: &[], slots: &[],
+};
+static COPEX_PAIR_CRAW: fm1_isa::IsaEntry = fm1_isa::IsaEntry {
+    name: "copex_craw", syntax: "R_R = copex(R_R) (#i) #", len: 4, count: 0, mask: 0, match_: 0,
+    group: "fpu", alt: &[], samples: &[], slots: &[],
 };
 static HALF_MEM_CRAW: fm1_isa::IsaEntry = fm1_isa::IsaEntry {
     name: "half_mem_craw", syntax: "h[R+#i] (raw)", len: 4, count: 0, mask: 0, match_: 0,
@@ -7849,6 +7892,7 @@ fn route_of(insn: &Instruction, alu4: &Option<Alu4>, bittest: &Option<BitTest>) 
             "mov2_craw" => 38,
             "ssat_craw" => 39,
             "dsp_craw" => 41,
+            "copex_craw" => 42,
             "byte_set_craw" => 40,
             "rep_i_r" | "rep_i_i" => 29,
             n if n.starts_with("fpu_") => ROUTE_FPU,
@@ -7964,6 +8008,7 @@ fn op_cost8(f: &Fast, len: u8, taken: bool, back: bool) -> u32 {
         Fast::FOp { .. } => 9,
         // the 64-bit products and multiply-accumulates (`f8 e1` rP = rA * rB, `fc e1` +=, `fe e1` -=)
         Fast::Raw { raw, .. } if raw & 0xff00 == 0xe100 && matches!(raw & 0xfe, 0xf8 | 0xfc | 0xfe) => 25,
+        Fast::Raw { route: 42, .. } => 128,
         _ => if taken { if back { 38 } else { 42 } } else { 5 },
     }
 }
@@ -8231,7 +8276,7 @@ fn raw_dest(route: u8, raw: u64) -> [(usize, u32); 2] {
         34 | 39 | 41 => one(u32::MAX),
         40 => one(0xff << (8 * ((raw >> 26) & 3))),
         21 if matches!(raw & 0xff, 0xde | 0xdf) => one(u32::MAX),
-        21 => {
+        21 | 42 => {
             let p = ((raw >> 29) & 7) as usize;
             [(2 * p, u32::MAX), (2 * p + 1, u32::MAX)]
         }
@@ -8346,7 +8391,7 @@ fn fast_raw(route: u16, insn: &Instruction, alu4: &Option<Alu4>, bittest: &Optio
             // (exec_raw's: bit 0 min, bit 16 signed; MinMax's 0 smin, 1 smax, 2 umin, 3 umax)
             kind: match (raw & 1 != 0, (raw >> 16) & 1 != 0) { (true, true) => 0, (false, true) => 1, (true, false) => 2, (false, false) => 3 },
         }),
-        21 | 22 | 27 | 39 | 40 | 41 => Some(Fast::Raw { route: route as u8, raw: raw as u32 }),
+        21 | 22 | 27 | 39 | 40 | 41 | 42 => Some(Fast::Raw { route: route as u8, raw: raw as u32 }),
         26 if insn.entry.len == 4 => Some(Fast::PushMask { mask: ((raw >> 16) & 0xffff) as u16 }),
         28 if insn.entry.len == 4 => Some(Fast::PopMask { mask: ((raw >> 16) & 0xffff) as u16 }),
         35 => {

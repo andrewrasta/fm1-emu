@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import * as persistence from './persistence.js';
 import * as tryout from './tryout.js';
+import * as remoteBridgeMod from './remote-bridge.js';
 const settle = () => new Promise(resolve => setImmediate(resolve));
 // What a pick sets going has come to rest. Its boot hashes the package on a thread of its own and takes a snapshot
 // from the worklet: turns of the loop alone do not wait for those on a loaded machine, so some real time is given too.
@@ -94,7 +95,7 @@ async function page(disk = storage(), initialSearch = '', selected = '', manualB
     matchMedia: () => ({ matches: false }), confirm: () => true,
     fetchPackage: async f => ({ bytes: new Uint8Array(960).fill(f.id === 'a' ? 1 : 2), url: f.package }),
     hubNewcomers: async () => [], hubCardUrl: id => `https://thefirmwarehub.com/#fw-${id}`,
-    ...persistence, ...tryout, SaveStore: class { constructor() { return disk; } }, ...extra };
+    ...persistence, ...tryout, ...remoteBridgeMod, SaveStore: class { constructor() { return disk; } }, ...extra };
   const source = readFileSync(new URL('./main.js', import.meta.url), 'utf8').replace(/^import .*;$/gm, '');
   const run = new Function(...Object.keys(environment), `return (async () => { ${source}\nreturn {
     startAudio, boot, flushRunning, setLatency, get running() { return running; },
