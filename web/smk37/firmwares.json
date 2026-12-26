@@ -588,23 +588,23 @@
   {
    "id": "klingklang",
    "name": "KLINGKLANG (fm1-dock)",
-   "version": "1.1.3",
+   "version": "1.2.0",
    "author": "joakimeriksson",
    "license": "GPL-3.0",
    "about": "Kraftwerk / The Man-Machine 4-module synth suite on fm1-dock by @joakimeriksson — Minimoog + Synthanorma sequencer, Sennheiser 20-band Vocoder, Polymoog 203a, and Robodrums.",
    "repo": "https://github.com/joakimeriksson/fm1-klingklang",
-   "package": "https://andrewrasta.github.io/smk37/firmware/community/fm1-dock-1.1.3-klingklang-smk37.fwsc",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/fm1-dock-1.2.0-klingklang-smk37.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
   },
   {
    "id": "fm1dock",
    "name": "fm1-dock",
-   "version": "1.1.3",
+   "version": "1.2.0",
    "author": "joakimeriksson",
    "license": "GPL-3.0",
    "about": "Modular multi-synth launcher firmware for SMK-37 by @joakimeriksson — carry multiple standalone synth modules in flash and switch between them live by holding HOME.",
    "repo": "https://github.com/joakimeriksson/fm1-dock",
-   "package": "https://andrewrasta.github.io/smk37/firmware/community/fm1-dock-1.1.3-smk37.fwsc",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/fm1-dock-1.2.0-smk37.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
   },
   {
@@ -643,12 +643,12 @@
   {
    "id": "fm1dock-digital",
    "name": "fm1-dock Digital",
-   "version": "1.1.3",
+   "version": "1.2.0",
    "author": "joakimeriksson",
    "license": "GPL-3.0",
    "about": "Pre-loaded Digital Synth pack for fm1-dock by @joakimeriksson — classic digital & wavetable synth modules (ESQ-1, FM6, SID, Scintilla) switchable live by holding HOME.",
    "repo": "https://github.com/joakimeriksson/fm1-dock",
-   "package": "https://andrewrasta.github.io/smk37/firmware/community/fm1-dock-1.1.3-digital-smk37.fwsc",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/fm1-dock-1.2.0-digital-smk37.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
   },
   {
@@ -825,6 +825,61 @@
    "about": "Dedicated Akai MPC controller firmware for M-Vave SMK-37 Pro by @Elpakozaurus — turns the 16 RGB pads, encoders, faders & transport into a tight plug-and-play Akai MPC hardware surface.",
    "repo": "https://github.com/Elpakozaurus/smk37-mpc",
    "package": "https://andrewrasta.github.io/smk37/firmware/community/smk37-mpc-1.0-pro.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "rainfm",
+   "name": "RainFM",
+   "version": "1.22",
+   "author": "hericdk (native SMK-37)",
+   "license": "GPL-3.0",
+   "about": "Expressive open-source FM synth & ambient performance instrument for M-VAVE SMK-37 Pro by @hericdk — bilingual EN/PT UI, atmospheric soundscapes, lush polyphonic FM engines, and immediate hands-on controls.",
+   "repo": "https://github.com/hericdk/RainFM",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/rainfm-1.22-smk37-en.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "loupe",
+   "name": "Loupe",
+   "version": "0.9-beta",
+   "author": "marius-tarceatu (native SMK-37)",
+   "license": "GPL-3.0",
+   "about": "Dedicated standalone multi-track looper & live jamming workstation natively built for M-VAVE SMK-37 Pro, Elite & MKE-P37 by @marius-tarceatu — fast loop capture, overdubbing, track muting, and built-in instruments.",
+   "repo": "https://github.com/marius-tarceatu/loupe",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/loupe-0.9-smk37-pro.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "livenperf",
+   "name": "LIVEnPERF Yei",
+   "version": "0.6.7",
+   "author": "jimmhyaraya (native SMK-37)",
+   "license": "GPL-3.0",
+   "about": "Live-performance synth & groove workstation built for the M-VAVE SMK-37 Pro & Elite by @jimmhyaraya — stage-ready sound switching, live FX, and immediate pad & encoder workflows.",
+   "repo": "https://github.com/jimmhyaraya/livenperf-yei",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/livenperf-0.6.7-smk37-pro.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "openvalive",
+   "name": "OpenVALive",
+   "version": "0.3.7",
+   "author": "Tom-Rfid (native SMK-37)",
+   "license": "GPL-3.0",
+   "about": "Native live-first virtual analog synthesizer and drum machine crafted specifically for M-VAVE SMK-37 Pro & Elite by @Tom-Rfid — crisp VA oscillators, resonant filter, punchy drums, and hands-on stage UI.",
+   "repo": "https://github.com/Tom-Rfid/OpenVALive_SMK-37",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/openvalive-0.3.7-smk37-pro.fwsc",
+   "installer": "https://andrewrasta.github.io/smk37/"
+  },
+  {
+   "id": "smksynth",
+   "name": "SMKSYNTH",
+   "version": "1.4.3",
+   "author": "4t59m4f784-creator (native SMK-37)",
+   "license": "GPL-3.0",
+   "about": "Performance-focused hybrid firmware for M-VAVE SMK-37 Pro & Elite by @4t59m4f784-creator (20★) combining OberVave's 8-voice analog polysynth with JIANT's DRUM-X percussion engine and Wireless MIDI.",
+   "repo": "https://github.com/4t59m4f784-creator/SMKSYNTH",
+   "package": "https://andrewrasta.github.io/smk37/firmware/community/smksynth-1.4.3-smk37-pro.fwsc",
    "installer": "https://andrewrasta.github.io/smk37/"
   }
  ]
